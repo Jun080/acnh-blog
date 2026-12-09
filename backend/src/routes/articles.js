@@ -1,5 +1,6 @@
 import express from "express";
 import multer from "multer";
+import path from "path";
 import { protect } from "../middleware/auth.js";
 import { getAllArticles, getArticleById, createArticle, updateArticle, deleteArticle, getMyArticles, publierArticle, brouillonArticle } from "../controllers/articleController.js";
 import { getArticleComments, createComment } from "../controllers/commentController.js";
