@@ -119,7 +119,7 @@ const Profile = () => {
                 image="https://acnh-blog-1.onrender.com/logo.png"
                 url="https://acnh-blog-1.onrender.com/my-articles"
             />
-		<div className="min-h-screen bg-acnhBlue-50 pb-24 pt-36">
+		<div className="min-h-screen bg-acnhBlue-50 pb-24 pt-28 lg:pt-36">
 			<div className="container">
 				<h1 className="text-acnhGreen-600 mb-4">Mon profil</h1>
 				<p className="text-acnhNeutre-800 mb-8">Gérez vos informations personnelles et votre mot de passe.</p>
@@ -130,12 +130,12 @@ const Profile = () => {
 					</div>
 				)}
 
-				<div className="grid grid-cols-3 gap-6 mb-10">
+				<div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
 					<div className="bg-white rounded-3xl border-4 border-acnhGreen-200 p-6">
 						<p className="text-acnhNeutre-700">Nom</p>
 						<p className="text-acnhNeutre-900 font-bold">{user.nom}</p>
 						<p className="text-acnhNeutre-700 mt-4">Email</p>
-						<p className="text-acnhNeutre-900 font-bold">{user.email}</p>
+						<p className="text-acnhNeutre-900 font-bold break-words">{user.email}</p>
 						<p className="text-acnhNeutre-700 mt-4">Inscription</p>
 						<p className="text-acnhNeutre-900 font-bold">{user.createdAt ? new Date(user.createdAt).toLocaleDateString() : ""}</p>
 					</div>
@@ -155,7 +155,7 @@ const Profile = () => {
                     </div>
 				</div>
 
-				<div className="grid grid-cols-2 gap-6">
+				<div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 					<form onSubmit={handleProfileUpdate} className="bg-white rounded-3xl border-4 border-acnhGreen-200 p-6 space-y-4">
 						<h2 className="text-acnhGreen-600">Modifier le profil</h2>
 						<div className="space-y-2">

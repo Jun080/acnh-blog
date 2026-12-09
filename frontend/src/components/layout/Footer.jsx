@@ -9,7 +9,7 @@ const Footer = () => {
     
 	return (
 		<footer className="bg-acnhBlue-100 border-t-2 border-dashed border-acnhNeutre-200">
-			<div className="container py-10 flex gap-8 items-start justify-evenly">
+			<div className="container py-10 flex flex-col sm:flex-row flex-wrap gap-8 items-start justify-evenly">
 				<div className="space-y-3">
 					<img src="/logo.png" alt="Logo" className="w-28" />
 					<p className="text-acnhNeutre-700 text-sm">Un coin de paradis pour partager <br /> tes trouvailles Animal Crossing.</p>
@@ -56,7 +56,7 @@ const Footer = () => {
 				</div>
 
 			</div>
-			<div className="border-t-2 border-dashed border-acnhNeutre-200 py-4 text-center text-acnhNeutre-700 text-sm">
+			<div className="border-t-2 border-dashed border-acnhNeutre-200 py-4 px-5 text-center text-acnhNeutre-700 text-sm">
 				© {new Date().getFullYear()} Archipel ACNH — Tous droits réservés. Animal Crossing™ est une marque déposée de Nintendo.
 			</div>
 		</footer>

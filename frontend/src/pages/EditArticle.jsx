@@ -121,9 +121,9 @@ const EditArticle = () => {
     }
 
     return (
-        <main className="pb-24 pt-36 bg-pattern-leaves">
+        <main className="pb-24 pt-28 lg:pt-36 bg-pattern-leaves">
             <div className="container">
-                    <div className="w-full max-w-5xl mx-auto bg-acnhOrange-50 rounded-2xl p-10 border-2 border-acnhGreen-200 relative z-10 flex flex-col gap-8">
+                    <div className="w-full max-w-5xl mx-auto bg-acnhOrange-50 rounded-2xl p-5 md:p-10 border-2 border-acnhGreen-200 relative z-10 flex flex-col gap-8">
                         <div className="flex items-center justify-between border-b-2 border-dashed border-acnhNeutre-200 pb-6">
                             <div>
                                 <h1 className="text-acnhGreen-700">Modifier l'article</h1>
@@ -131,8 +131,8 @@ const EditArticle = () => {
                             </div>
                         </div>
 
-                        <div className="grid grid-cols-12 gap-8">
-                            <div className="col-span-8 flex flex-col gap-6">
+                        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div className="lg:col-span-8 flex flex-col gap-6">
                                 <div className="flex flex-col gap-2">
                                     <h2 className="text-acnhBlue-600">Titre de l'article</h2>
                                     <input
@@ -158,7 +158,7 @@ const EditArticle = () => {
                                 </div>
                             </div>
 
-                            <div className="col-span-4 flex flex-col gap-6">
+                            <div className="lg:col-span-4 flex flex-col gap-6">
                                 <div className="flex flex-col gap-2">
                                     <h2 className="text-acnhBlue-600">Catégorie</h2>
                                     <div className="grid grid-cols-2 gap-3">
@@ -229,7 +229,7 @@ const EditArticle = () => {
                             </div>
                         </div>
 
-                        <div className="flex flex-row items-center justify-end gap-4 pt-4 mt-2 border-t-2 border-dashed border-acnhNeutre-200">
+                        <div className="flex flex-row flex-wrap items-center justify-end gap-4 pt-4 mt-2 border-t-2 border-dashed border-acnhNeutre-200">
                             <button type="button" onClick={() => navigate(-1)} className="btn-ac btn-ac-orange">
                                 Annuler
                             </button>

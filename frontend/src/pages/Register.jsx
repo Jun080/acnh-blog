@@ -71,14 +71,14 @@ const Register = () => {
                 image="https://acnh-blog-1.onrender.com/logo.png"
                 url="https://acnh-blog-1.onrender.com/register"
             />
-        <div className="min-h-screen grid grid-cols-2">
-            <div className="relative min-h-screen">
+        <div className="min-h-screen grid grid-cols-1 lg:grid-cols-2">
+            <div className="relative hidden lg:block min-h-screen">
                 <img src="/img/login-bg.jpg" alt="image du jeu animal crossing new horizon" className="absolute inset-0 h-full w-full object-cover" />
             </div>
 
-            <div className="bg-acnhBlue-50 flex items-center py-16">
+            <div className="bg-acnhBlue-50 flex items-center pt-32 pb-16 lg:py-16">
                 <div className="container">
-                    <div className="mx-44 flex flex-col gap-2">
+                    <div className="lg:mx-12 xl:mx-44 flex flex-col gap-2">
                         <h1 className="text-acnhGreen-600">Bienvenue dans l'archipel !</h1>
                         <p className="text-acnhNeutre-900 mb-6">
                             Crée ton compte pour publier tes trouvailles, partager tes déco et suivre tes villageois préférés.

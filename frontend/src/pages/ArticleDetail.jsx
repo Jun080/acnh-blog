@@ -190,12 +190,12 @@ const ArticleDetail = () => {
                 image={`${process.env.REACT_APP_UPLOADS_URL}/${article.image}`}
                 url={`https://acnh-blog-1.onrender.com/articles/${article?._id}`}
             />
-        <div className="min-h-screen bg-pattern-confetti pb-24 pt-36">
+        <div className="min-h-screen bg-pattern-confetti pb-24 pt-28 lg:pt-36">
             <div className="container">
                 <div className="mx-auto">
-                    <article className="bg-white rounded-3xl border-4 border-acnhGreen-200 p-8">
+                    <article className="bg-white rounded-3xl border-4 border-acnhGreen-200 p-5 md:p-8">
                         
-                        <div className="relative h-64">
+                        <div className="relative h-48 md:h-64">
                             {article.image ? (
                                 <img src={`${process.env.REACT_APP_UPLOADS_URL}/${article.image}`} alt={article.titre} className="w-full h-full object-cover rounded-2xl" />
                             ) : (
@@ -252,13 +252,13 @@ const ArticleDetail = () => {
                         </div>
 
                         <div className="mt-12 pt-8 border-t-2 border-dashed border-acnhNeutre-200">
-                            <div className="flex items-center justify-between">
+                            <div className="flex flex-col items-start gap-4 md:flex-row md:items-center justify-between">
                                 <div className="text-acnhNeutre-600">
                                     Dernière modification : {new Date(article.updatedAt).toLocaleDateString()}
                                 </div>
 
                                 {isAuthor && (
-                                    <div className="flex gap-3">
+                                    <div className="flex flex-wrap gap-3">
                                         <button 
                                             onClick={() => handleToggleStatus(article._id, article.statut)}
                                             className={`btn-ac ${article.statut === "publié" ? "btn-ac-orange" : "btn-ac-green"}`}
@@ -284,7 +284,7 @@ const ArticleDetail = () => {
                     </article>
 
                     {article.statut === "publié" && (
-                        <section className="mt-12 bg-white rounded-3xl border-4 border-acnhBlue-200 p-8">
+                        <section className="mt-12 bg-white rounded-3xl border-4 border-acnhBlue-200 p-5 md:p-8">
                             <h2 className="text-acnhBlue-600 mb-6">Commentaires ({comments.length})</h2>
 
                             {localStorage.getItem("userToken") ? (
@@ -315,8 +315,8 @@ const ArticleDetail = () => {
                                 ) : (
                                     comments.map((comment) => (
                                         <div key={comment._id} className="bg-acnhBlue-50 rounded-2xl p-4 border-2 border-acnhBlue-200">
-                                            <div className="flex justify-between items-start mb-2">
-                                                <div className="flex items-center gap-2">
+                                            <div className="flex flex-wrap justify-between items-start gap-2 mb-2">
+                                                <div className="flex flex-wrap items-center gap-2">
                                                     <img src="/img/icons/icon-passport.png" alt="" className="w-6 h-6" />
                                                     <span className="font-bold text-acnhNeutre-900">
                                                         {comment.auteur?.nom || "Utilisateur"}

@@ -111,9 +111,9 @@ const MyArticles = () => {
                 image="https://acnh-blog-1.onrender.com/logo.png"
                 url="https://acnh-blog-1.onrender.com/my-articles"
             />
-        <div className="min-h-screen bg-acnhBlue-50 pb-24 pt-36">
+        <div className="min-h-screen bg-acnhBlue-50 pb-24 pt-28 lg:pt-36">
             <div className="container">
-                <div className="flex items-center justify-between mb-8">
+                <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center justify-between mb-8">
                     <div>
                         <h1 className="text-acnhGreen-600 mb-2">Mes Articles</h1>
                         <p className="text-acnhNeutre-900">Gérez vos publications</p>
@@ -129,7 +129,7 @@ const MyArticles = () => {
                     </div>
                 )}
 
-                <div className="mb-8 flex gap-3">
+                <div className="mb-8 flex flex-wrap gap-3">
                     <button 
                         onClick={() => setFilter("tous")}
                         className={`btn-ac-icon ${filter === "tous" ? "bg-acnhGreen-200 border-acnhGreen-400 text-acnhGreen-900" : "bg-acnhNeutre-100 border-acnhNeutre-200 text-acnhNeutre-900"}`}
@@ -157,7 +157,7 @@ const MyArticles = () => {
                         </p>
                     </div>
                 ) : (
-                    <div className="grid grid-cols-3 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {filteredArticles.map((article) => (
                             <article key={article._id} className={`flex flex-col h-full border-2 ${getIconStyle(article.categorie)} rounded-lg overflow-hidden`}>
                                 <div className="relative h-48 bg-acnhNeutre-200">

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const LoginForm = ({ email, password, onEmailChange, onPasswordChange, onSubmit, message }) => {
     return (
-        <form onSubmit={onSubmit} className="bg-acnhOrange-50 w-full rounded-3xl border-4 border-acnhBlue-200 p-8 space-y-5 flex flex-col items-center">
+        <form onSubmit={onSubmit} className="bg-acnhOrange-50 w-full rounded-3xl border-4 border-acnhBlue-200 p-5 sm:p-8 space-y-5 flex flex-col items-center">
             <div className="space-y-2 w-full">
                 <label className="text-acnhNeutre-900">Email</label>
                 <input

@@ -45,7 +45,7 @@ const PublicProfil = () => {
 	}
 
 	return (
-		<div className="min-h-screen bg-acnhBlue-50 pb-24 pt-36">
+		<div className="min-h-screen bg-acnhBlue-50 pb-24 pt-28 lg:pt-36">
 			<div className="container">
 				<h1 className="text-acnhGreen-600 mb-2">Profil public</h1>
 				<p className="text-acnhNeutre-800 mb-6">Découvrez les publications de {user.nom}</p>
@@ -55,7 +55,7 @@ const PublicProfil = () => {
 						<p className="text-acnhNeutre-700">Nom</p>
 						<p className="text-acnhNeutre-900 font-bold">{user.nom}</p>
 						<p className="text-acnhNeutre-700 mt-4">Email</p>
-						<p className="text-acnhNeutre-900 font-bold">{user.email}</p>
+						<p className="text-acnhNeutre-900 font-bold break-words">{user.email}</p>
 						<p className="text-acnhNeutre-700 mt-4">Inscription</p>
 						<p className="text-acnhNeutre-900 font-bold">{user.createdAt ? new Date(user.createdAt).toLocaleDateString() : ""}</p>
 					</div>
@@ -65,7 +65,7 @@ const PublicProfil = () => {
 						{articles.length === 0 ? (
 							<p className="text-acnhNeutre-600">Aucun article publié pour l'instant.</p>
 						) : (
-							<div className="grid grid-cols-3 gap-6">
+							<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 								{articles.map((article) => (
 									<article key={article._id} className={`flex flex-col h-full border-2 ${getIconStyle(article.categorie)} rounded-lg overflow-hidden`}>
 										<div className="relative h-48 bg-acnhNeutre-200">
