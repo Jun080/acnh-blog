@@ -91,8 +91,8 @@ function Home() {
                 <section id="articles" className="bg-acnhBlue-100">
                     <div className="py-8 border-y-2 border-dashed border-acnhNeutre-200">
                         <div className="container">
-                            <div className="mx-auto flex w-full gap-4 flex-row items-center justify-between">
-                                <div className="flex gap-3">
+                            <div className="mx-auto flex w-full gap-4 flex-col items-stretch lg:flex-row lg:items-center justify-between">
+                                <div className="flex flex-wrap gap-3">
                                     <button
                                         type="button"
                                         onClick={() => handleCategory("")}
@@ -145,7 +145,7 @@ function Home() {
                                         </button>
                                     )}
                                 </div>
-                                <div className="relative w-72">
+                                <div className="relative w-full lg:w-72">
                                     <span className="pointer-events-none absolute inset-y-0 left-3 flex items-center text-acnhNeutre-600">🔍</span>
                                     <input
                                         type="text"
@@ -166,7 +166,7 @@ function Home() {
                             <p className="py-8 text-acnhNeutre-600">Aucun article trouvé.</p>
                         ) : (
                             <div className="py-8">
-                                <div className="grid grid-cols-3 gap-6">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                                     {articles.map((article) => (
                                         <article key={article._id} className={`flex flex-col h-full border-2 ${getIconStyle(article.categorie)} rounded-lg overflow-hidden`}>
                                             <div className="relative h-48 bg-acnhNeutre-200">
@@ -226,7 +226,7 @@ function Home() {
                                         </article>
                                     ))}
                                 </div>
-                                <div className="flex items-center justify-center gap-3 mt-8">
+                                <div className="flex flex-wrap items-center justify-center gap-3 mt-8">
                                     <button
                                         type="button"
                                         onClick={() => setPage((p) => Math.max(p - 1, 1))}

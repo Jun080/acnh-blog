@@ -1,8 +1,10 @@
+import { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 
 const HeaderMenu = () => {
     const navigate = useNavigate();
     const location = useLocation();
+    const [open, setOpen] = useState(false);
 
     const isLoggedIn = () => {
         return localStorage.getItem("userToken") !== null;
@@ -16,7 +18,11 @@ const HeaderMenu = () => {
                 <img src="/logo.png" alt="Logo Animal Crossing New Horizons" width={100} height="auto" />
             </Link>
 
-            <nav>
+            <button type="button" className="menu-toggle" aria-expanded={open} onClick={() => setOpen(!open)}>
+                <span aria-hidden="true">☰</span> Menu
+            </button>
+
+            <nav className={open ? "is-open" : ""} onClick={() => setOpen(false)}>
                 <ul className="flex gap-10">
                     <li>
                         <Link to="/" className={`nav-link-ac ${isActive("/") ? "nav-link-ac-active" : ""}`}>Accueil</Link>

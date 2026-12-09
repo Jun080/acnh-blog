@@ -1,5 +1,47 @@
 .header-menu {
-    @apply fixed top-5 left-1/2 transform -translate-x-1/2 flex items-center gap-12 z-50 px-8 py-4 rounded-2xl bg-acnhBlue-100;
+    @apply fixed top-3 left-3 right-3 flex flex-wrap items-center justify-between z-50 px-4 py-2 rounded-2xl bg-acnhBlue-100;
+}
+
+.header-menu > a img {
+    width: 64px;
+}
+
+.menu-toggle {
+    @apply px-2 py-2 font-bold text-acnhNeutre-600;
+}
+
+.header-menu nav {
+    @apply hidden w-full;
+}
+
+.header-menu nav.is-open {
+    @apply block;
+}
+
+.header-menu nav ul {
+    @apply flex-col gap-3 py-3;
+}
+
+@media (min-width: 1024px) {
+    .header-menu {
+        @apply top-5 left-1/2 right-auto transform -translate-x-1/2 flex-nowrap justify-start gap-12 px-8 py-4;
+    }
+
+    .header-menu > a img {
+        width: 100px;
+    }
+
+    .menu-toggle {
+        @apply hidden;
+    }
+
+    .header-menu nav {
+        @apply block w-auto;
+    }
+
+    .header-menu nav ul {
+        @apply flex-row gap-10 py-0;
+    }
 }
 
 .nav-link-ac {
